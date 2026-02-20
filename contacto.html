@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-wifth, initial-scale=1.0">
+        <title>Reserva | Black Summit Coffee</title>
+        <link rel="icon" href="data:imagen/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+        <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+
+        <header>
+            <a href="index.html" class="logo-contenedor">
+                <span class="logo-grande">Black Summit</span>
+                <span class="logo-pequeño">COFFEE ROASTERS</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+
+            <nav class="menu-principal">
+                <a href="index.html">Inicio</a>
+                <a href="historia.html">Nuestra Historia</a>
+                <a href="menu.html">Menú</a>
+                <a href="tiendas.html">Tiendas</a>
+                <a href="contacto.html" class="btn-reserva" style="background-color: var(--dorado-premium); color: #000 !important;">Reserva</a>
+            </nav>
+        </header>
+
+        <main>
+            <div style="height: 120px;"></div>
+            
+            <section class="seccion-reserva">
+                <div class="contenedor-formulario">
+                    <h2 class="titulo-dorado" style="text-align: center; margin-bottom: 10px;">Reserva tu Experiencia</h2>
+                    <p class="text-aling: center; color: #ccc; margin-bottom: 40px; font-size: 1.1rem;">Asegurar tu lugar y prepararemos todo para tu llegada.</p>
+
+                    <form id="formulario-reserva" class="formulario-premium">
+
+                        <div class="grupo-input">
+                            <label for="res-nombre">Nombre y Apellido</label>
+                            <input type="text" id="res-nombre" required placeholder="Ej. Carlos Mendoza">
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="res-sede">Cafeteria *</label>
+                            <select id="res-sede" required>
+                                <option value="" disable selected>Seleccionar una ubicación</option>
+                                <option value="Centro Financiero (La Carolina)">Centro Financiero (La Carolina)</option>
+                                <option value="Centro Historico (Plaza Grande)">Centro Historico (Plaza Grande)</option>
+                            </select>
+                        </div>
+
+                        <div class="fila-inputs">
+                            <div class="grupo-input">
+                                <label for="red-fecha">Fecha *</label>
+                                <input type="date" id="res-fecha" required>
+                            </div>
+                            <div class="grupo-input">
+                                <label for="res-hora">Hora *</label>
+                                <input type="time" id="res-hora" required>
+                            </div>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="res-personas">Número de Personas *</label>
+                            <select id="res-personas" required>
+                                <option value="1">1 Persona</option>
+                                <option value="2" selected>2 Personas</option>
+                                <option value="3">3 Persona</option>
+                                <option value="4">4 Persona</option>
+                                <option value="5">5 o más Persona</option>
+                            </select>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="res-notas">Peticiones Especiales (Opcional)</label>
+                            <textarea id="res-notas" rows="3" placeholder="Ej. Es por un aniversario, necesito asiento cerca de la ventana..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-enviar-reservar">Confirmar por WhatsApp</button>
+                    </form>
+                </div>
+            </section>
+
+            <div style="height: 80px;"></div>
+        </main>
+
+        <footer class="footer-premium">
+            <div class="footer-contenido">
+                <div class="logo footer">
+                    <span class="logo-grande">Black Summit</span>
+                    <span class="logo-pequeño">COFFEE ROASTERS</span>
+                </div>
+
+                <div class="redes-footer">
+                    <a href="#" target="_blank">Instragram</a>
+                    <a href="#" target="_blank">Facebook</a>
+                    <a href="#" target="_blank">TikTok</a>
+                    <a href="#" target="_blank">WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="footer-copy">
+                <p>&copy 2026 Black Summit Coffee. Todos los derechos reservados.</p>
+                <p class="creditos-dev">Diseñado por Dominion Entertainmet.</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

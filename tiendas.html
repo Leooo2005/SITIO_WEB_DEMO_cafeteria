@@ -1,0 +1,129 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestras Tiendas | Black Summit Coffee</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header>
+        <a href="index.html" class="logo-contenedor">
+            <span class="logo-grande">Black Summit</span>
+            <span class="logo-pequeño">COFFEE ROASTERS</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+
+        <nav class="menu-principal">
+            <a href="index.html">Inicio</a>
+            <a href="historia.html">Nuestra historia</a>
+            <a href="menu.html">Menú</a>
+            <a href="tiendas.html" style="color: var(--dorado-premium); font-weight: bold;">Tiendas</a>
+            <a href="contacto.html" class="btn-reserva">Reserva</a>
+        </nav>
+    </header>
+
+    <main>
+    <div style="height: 120px;"></div> 
+
+    <section class="seccion-tiendas contenedor-principal">
+        <h2 class="titulo-dorado" style="text-align: center; font-size: 3rem; margin-bottom: 10px;">Nuestras Ubicaciones</h2>
+        <p style="text-align: center; color: #ccc; margin-bottom: 50px; font-size: 1.1rem;">Encuentra tu Black Summit más cercano.</p>
+        
+        <div class="bloque-tienda">
+            
+            <div class="tarjeta-ubicacion-premium">
+                <div class="info-ubicacion">
+                    <h3>Centro Financiero</h3>
+                    <p class="direccion">Av. Naciones Unidas y República de El Salvador</p>
+                    <div class="detalles-contacto">
+                        <p>📞 099 999 9999</p>
+                        <p>🕒 Lun - Dom: 7:00 AM - 10:00 PM</p>
+                    </div>
+                </div>
+                <div class="marco-foto-tienda">
+                    <img src="portadas/cafeteria1.jpg" alt="Interior La Carolina">
+                </div>
+            </div>
+
+            <div class="mapa-individual-premium">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.790237971944!2d-78.48087822526753!3d-0.1799506354688857!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d59a87fb79781b%3A0x3e62cb92388400!2sAv.%20Naciones%20Unidas%20%26%20Av.%20Rep%C3%BAblica%20de%20El%20Salvador%2C%20Quito%20170135!5e0!3m2!1ses!2sec!4v1708190000000!5m2!1ses!2sec" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>    
+
+        <div class="bloque-tienda" style="margin-top: 50px;">
+            
+            <div class="tarjeta-ubicacion-premium">
+                <div class="info-ubicacion">
+                    <h3>Centro Histórico</h3>
+                    <p class="direccion">Calle García Moreno y Sucre, Plaza Grande</p>
+                    <div class="detalles-contacto">
+                        <p>📞 098 888 8888</p>
+                        <p>🕒 Lun - Sáb: 8:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+                <div class="marco-foto-tienda">
+                    <img src="portadas/Cafeteria.jpg" alt="Interior Centro Histórico">
+                </div>
+            </div>
+
+            <div class="mapa-individual-premium">
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.759838386107!2d-78.5139750252673!3d-0.22060013548202942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d59a27007a525b%3A0x691018701033031!2sPlaza%20Grande!5e0!3m2!1ses!2sec!4v1708190100000!5m2!1ses!2sec" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+        
+        <div style="height: 80px;"></div> 
+    </section>
+</main>
+
+    <footer class="footer-premium">
+        <div class="footer-contenido">
+            <div class="logo-footer">
+                <span class="logo-grande">Black Summit</span><br>
+                <span class="logo-pequeño">COFFEE ROASTERS</span>
+            </div>
+
+            <div class="redes-footer">
+                <a href="#" target="_blank">Instagram</a>
+                <a href="#" target="_blank">Facebook</a>
+                <a href="#" target="_blank">TikTok</a>
+                <a href="#" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="footer-copy">
+            <p>&copy; 2026 Black Summit Coffee. Todos los derechos reservados.</p>
+            <p class="creditos-dev">Diseñado por Dominion Entertainment.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        function cambiarMapa(url, elementoClickeado) {
+            // 1. Cambia el enlace (src) del iframe del mapa
+            document.getElementById('mapa-interactivo').src = url;
+            
+            // 2. Quita el borde dorado a todas las tarjetas
+            document.querySelectorAll('.tarjeta-ubicacion').forEach(t => {
+                t.classList.remove('activa');
+            });
+            
+            // 3. Le pone el borde dorado solo a la tarjeta a la que le diste clic
+            elementoClickeado.classList.add('activa');
+        }
+    </script>
+</body>
+</html>
