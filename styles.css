@@ -818,6 +818,7 @@ header {
 }
 
 /* --- CELULARES PEQUEÑOS --- */
+/* --- CELULARES PEQUEÑOS --- */
 @media (max-width: 601px) {
     .logo-grande { font-size: 1.5rem; } 
     .logo-pequeño { font-size: 0.55rem; letter-spacing: 2px; }
@@ -831,4 +832,47 @@ header {
     .fila-inputs { flex-direction: column !important; gap: 0 !important; }
     .formulario-premium { padding: 25px 15px !important; }
     .btn-enviar-reserva { font-size: 0.95rem !important; padding: 15px 20px !important; width: 100% !important; }
+
+    /* ====================================================
+       NUEVO: GRILLA DE 3 CUADROS PARA EL MENÚ EN CELULAR
+       ==================================================== */
+    .grid-menu {
+        grid-template-columns: repeat(3, 1fr) !important; /* Fuerza 3 columnas exactas */
+        gap: 10px !important; /* Espacio reducido entre los cuadros */
+        padding: 10px 0 !important;
+    }
+
+    .tarjeta-producto {
+        border-radius: 8px !important; /* Bordes un poco más finos para no robar espacio */
+    }
+
+    .info-producto {
+        padding: 8px 5px !important;
+        text-align: center !important; /* Centra el texto tipo App */
+        justify-content: flex-start !important;
+    }
+
+    .info-producto h3 {
+        font-size: 0.75rem !important; /* Letra adaptada para 3 columnas */
+        margin-bottom: 5px !important;
+        line-height: 1.2 !important;
+        /* Este truco hace que si el nombre es muy largo, máximo ocupe 2 líneas */
+        display: -webkit-box;
+        -webkit-line-clamp: 2; 
+        line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .info-producto .precio {
+        font-size: 0.85rem !important;
+        margin-top: auto; /* Empuja el precio hacia abajo */
+    }
+    
+    /* Aseguramos que la ventana flotante se siga viendo grande en celular */
+    .modal-contenido {
+        width: 95% !important;
+        max-height: 85vh !important;
+    }
 }
+
