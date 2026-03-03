@@ -3,11 +3,16 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Nuestra Historia | Black Summit Coffee</title>
-        <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+        
+        <title>Menú | Black Summit Coffee</title>
+        <meta name="description" content="Explora nuestro menú interactivo. Desde espressos puros hasta postres artesanales y panadería premium.">
+        <meta name="keywords" content="Menú Cafetería, Menú Interactivo, Postres, Panadería, Café Arábica, Black Summit">
+        <meta name="author" content="Zenith Studio">
+        <meta name="robots" content="index, follow">
+        <meta name="theme-color" content="#0f0f0f">
 
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
         <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
-    
         <link rel="stylesheet" href="styles.css">
     </head>
 <body>
@@ -31,7 +36,7 @@
 
     <section class="contenedor-menu-interactivo">
         
-        <aside class="sidebar-categorias oculto-premium">
+        <aside class="sidebar-categorias">
             <h3>Nuestro Menú</h3>
             <ul id="lista-categorias">
                 <li><a href="#" data-target="todos" class="categoria-activa">Todo el Menú</a></li>
@@ -45,7 +50,7 @@
 
         <main class="area-productos">
             
-            <div class="barra-filtros oculto-premium">
+            <div class="barra-filtros">
                 <h2 id="titulo-categoria-actual">Todo el Menú</h2>
                 <div class="ordenar-por">
                     <label for="sort-precio">Ordenar por:</label>
@@ -57,10 +62,10 @@
                 </div>
             </div>
 
-            <div class="grid-menu oculto-premium" id="grid-productos">
+            <div class="grid-menu" id="grid-productos">
                 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="4.50" data-temperature="caliente" data-nombre="Cappuccino" data-calorias="120">
-                    <div class="img-producto-contenedor"><img src="caffee/Cappuccino.jpg" alt="Cappuccino"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/Cappuccino.jpg" alt="Cappuccino" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Cappuccino</h3>
                         <span class="precio">$4.50</span>
@@ -68,7 +73,7 @@
                 </div>
                 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="3.00" data-temperature="caliente" data-nombre="Espresso" data-calorias="20">
-                    <div class="img-producto-contenedor"><img src="caffee/cafe_express.jpg" alt="Espresso"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/cafe_express.jpg" alt="Espresso" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Espresso</h3>
                         <span class="precio">$3.00</span>
@@ -76,7 +81,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="3.80" data-temperature="caliente" data-nombre="Caffè Americano" data-calorias="20">
-                    <div class="img-producto-contenedor"><img src="caffee/cafe_americano.jpg" alt="Caffè Americano"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/cafe_americano.jpg" alt="Caffè Americano" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Caffè Americano</h3>
                         <span class="precio">$3.80</span>
@@ -84,7 +89,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="2.03" data-temperature="caliente" data-nombre="Caffè Latte" data-calorias="250">
-                    <div class="img-producto-contenedor"><img src="caffee/Latte.jpg" alt="Caffè Latte"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/Latte.jpg" alt="Caffè Latte" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Caffè Latte</h3>
                         <span class="precio">$2.03</span>
@@ -92,7 +97,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="2.50" data-temperature="caliente" data-nombre="Caffè Mixto" data-calorias="130">
-                    <div class="img-producto-contenedor"><img src="caffee/caffee_con_leche.jpg" alt="Caffè Mixto"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/caffee_con_leche.jpg" alt="Caffè Mixto" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Caffè Mixto</h3>
                         <span class="precio">$2.50</span>
@@ -100,7 +105,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="3.00" data-temperature="caliente" data-nombre="Ristretto" data-calorias="20">
-                    <div class="img-producto-contenedor"><img src="caffee/ristretto.jpg" alt="Ristretto"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/ristretto.jpg" alt="Ristretto" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Ristretto</h3>
                         <span class="precio">$1.50</span>
@@ -108,7 +113,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="4.75" data-temperature="frio" data-nombre="Cold Brew" data-calorias="5">
-                    <div class="img-producto-contenedor"><img src="caffee/cold_brew.jpg" alt="Cold Brew"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/cold_brew.jpg" alt="Cold Brew" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Cold Brew</h3>
                         <span class="precio">$4.75</span>
@@ -116,7 +121,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="3.95" data-temperature="frio" data-nombre="Caffè Helado" data-calorias="20">
-                    <div class="img-producto-contenedor"><img src="caffee/cafe_helado.jpg" alt="Caffè Helado"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/cafe_helado.jpg" alt="Caffè Helado" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Caffè Helado</h3>
                         <span class="precio">$3.95</span>
@@ -124,7 +129,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="4.95" data-temperature="frio" data-nombre="Latte Frio" data-calorias="220">
-                    <div class="img-producto-contenedor"><img src="caffee/latte_frio.jpg" alt="Latte Frio"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/latte_frio.jpg" alt="Latte Frio" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Latte Frio</h3>
                         <span class="precio">$4.95</span>
@@ -132,7 +137,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="cafes" data-precio="5.25" data-temperature="Frio" data-nombre="Frappuchino" data-calorias="560">
-                    <div class="img-producto-contenedor"><img src="caffee/cafe_frappe_frio.jpg" alt="Frappuchino"></div>
+                    <div class="img-producto-contenedor"><img src="caffee/cafe_frappe_frio.jpg" alt="Frappuchino" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Frappuchino</h3>
                         <span class="precio">$5.25</span>
@@ -140,7 +145,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="tes" data-precio="4.85">
-                    <div class="img-producto-contenedor"><img src="te/matcha.jpg" alt="Té Matcha"></div>
+                    <div class="img-producto-contenedor"><img src="te/matcha.jpg" alt="Té Matcha" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Té Matcha</h3>
                         <span class="precio">$4.85</span>
@@ -148,7 +153,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="tes" data-precio="3.15">
-                    <div class="img-producto-contenedor"><img src="te/te_de_canela.jpg" alt="Té de Canela"></div>
+                    <div class="img-producto-contenedor"><img src="te/te_de_canela.jpg" alt="Té de Canela" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Té de Canela</h3>
                         <span class="precio">$3.15</span>
@@ -156,7 +161,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="tes" data-precio="1.00">
-                    <div class="img-producto-contenedor"><img src="te/te_infusion.jpg" alt="Té de Infusión"></div>
+                    <div class="img-producto-contenedor"><img src="te/te_infusion.jpg" alt="Té de Infusión" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Té de Infusión</h3>
                         <span class="precio">$1.00</span>
@@ -164,7 +169,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="tes" data-precio="3.15">
-                    <div class="img-producto-contenedor"><img src="te/te_negro.jpg" alt="Té Negro"></div>
+                    <div class="img-producto-contenedor"><img src="te/te_negro.jpg" alt="Té Negro" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Té Negro</h3>
                         <span class="precio">$3.15</span>
@@ -172,7 +177,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="tes" data-precio="0.60">
-                    <div class="img-producto-contenedor"><img src="te/te_turco.jpg" alt="Té Turco"></div>
+                    <div class="img-producto-contenedor"><img src="te/te_turco.jpg" alt="Té Turco" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Té Turco</h3>
                         <span class="precio">$0.60</span>
@@ -180,7 +185,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="tes" data-precio="3.15">
-                    <div class="img-producto-contenedor"><img src="te/te_verde.jpg" alt="Té Verde"></div>
+                    <div class="img-producto-contenedor"><img src="te/te_verde.jpg" alt="Té Verde" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Té Verde</h3>
                         <span class="precio">$3.15</span>
@@ -188,7 +193,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="panes" data-precio="0.75" data-calorias="270" data-descripcion="Crujiente por fuera, suave y alveolado por dentro. Elaborado con auténtica mantequilla francesa y un proceso de laminado tradicional." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="Pan/croasant.jpg" alt="Croissant"></div>
+                    <div class="img-producto-contenedor"><img src="Pan/croasant.jpg" alt="Croissant" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Croissant</h3>
                         <span class="precio">$0.75</span>
@@ -196,7 +201,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="panes" data-precio="1.25" data-calorias="240" data-descripcion="Auténtico pan rústico italiano de alta hidratación. Fermentación prolongada de 24 horas que garantiza una corteza crujiente y una miga ligera." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="Pan/ciabatta.jpg" alt="Ciabatta"></div>
+                    <div class="img-producto-contenedor"><img src="Pan/ciabatta.jpg" alt="Ciabatta" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Ciabatta</h3>
                         <span class="precio">$1.25</span>
@@ -204,7 +209,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="panes" data-precio="1.30" data-calorias="340" data-descripcion="Masa dulce, ligera y esponjosa, enriquecida con huevos de campo y mantequilla premium. Un clásico de la panadería europea." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="Pan/brioche.jpg" alt="Brioche"></div>
+                    <div class="img-producto-contenedor"><img src="Pan/brioche.jpg" alt="Brioche" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Brioche</h3>
                         <span class="precio">$1.30</span>
@@ -212,7 +217,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="panes" data-precio="0.65" data-calorias="280" data-descripcion="Pan tradicional francés de corteza crujiente y dorada, con miga ligera y aireada. Elaborado con fermentación lenta para un sabor delicado y auténtico." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="Pan/baguet.jpg" alt="Baguette"></div>
+                    <div class="img-producto-contenedor"><img src="Pan/baguet.jpg" alt="Baguette" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Baguette</h3>
                         <span class="precio">$0.65</span>
@@ -220,7 +225,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="panes" data-precio="0.85" data-calorias="220" data-descripcion="Preparación artesanal a base de maíz, de textura firme por fuera y suave por dentro. Versátil y tradicional, ideal para acompañar o rellenar." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="Pan/pan_arepa.jpg" alt="Pan Arepa"></div>
+                    <div class="img-producto-contenedor"><img src="Pan/pan_arepa.jpg" alt="Pan Arepa" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pan Arepa</h3>
                         <span class="precio">$0.85</span>
@@ -228,7 +233,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="panes" data-precio="1.40" data-calorias="270" data-descripcion="Pan clásico de miga suave y esponjosa, con corteza fina y sabor delicado. Perfecto para el día a día por su textura ligera y uniforme." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="Pan/pan_blanco.jpg" alt="Pan Blanco"></div>
+                    <div class="img-producto-contenedor"><img src="Pan/pan_blanco.jpg" alt="Pan Blanco" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pan Blanco</h3>
                         <span class="precio">$1.40</span>
@@ -236,15 +241,15 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="panes" data-precio="1.15" data-calorias="260" data-descripcion="Pan de carácter intenso y ligeramente ácido, elaborado con harina de centeno. Miga compacta y aroma profundo que resalta su perfil rústico." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="Pan/pan_centeno.jpg" alt="Pan Centeno"></div>
+                    <div class="img-producto-contenedor"><img src="Pan/pan_centeno.jpg" alt="Pan Centeno" loading="lazy"></div>
                     <div class="info-producto">
-                        <h3>Croissant Francés</h3>
+                        <h3>Pan Centeno</h3>
                         <span class="precio">$1.15</span>
                     </div>
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="panes" data-precio="0.25" data-calorias="290" data-descripcion="Pan elaborado con harina integral seleccionada y una mezcla de semillas tostadas, que aportan textura crujiente y sabor natural. De miga densa y nutritiva, con carácter rústico y aroma artesanal." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="Pan/pan_integral_con_semilla.jpg" alt="Pan Integral con Semillas"></div>
+                    <div class="img-producto-contenedor"><img src="Pan/pan_integral_con_semilla.jpg" alt="Pan Integral con Semillas" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pan Integral con Semillas</h3>
                         <span class="precio">$0.25</span>
@@ -252,7 +257,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="panes" data-precio="2.25" data-calorias="380" data-descripcion="Masa dulce y esponjosa de origen italiano, enriquecida con frutas confitadas y notas cítricas. Su textura aireada y aroma festivo lo convierten en un clásico navideño."data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="Pan/panettone.jpg" alt="Panettone"></div>
+                    <div class="img-producto-contenedor"><img src="Pan/panettone.jpg" alt="Panettone" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Panettone</h3>
                         <span class="precio">$2.25</span>
@@ -260,7 +265,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="pasteles" data-precio="22.50" data-calorias="380" data-descripcion="Suave bizcocho de chocolate artesanal con textura húmeda y sabor profundo, ideal para celebraciones especiales.">
-                    <div class="img-producto-contenedor"><img src="pasteles/pastel_1.jpg" alt="Pastel de Chocolate"></div>
+                    <div class="img-producto-contenedor"><img src="pasteles/pastel_1.jpg" alt="Pastel de Chocolate" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pastel de Chocolate</h3>
                         <span class="precio">$22.50</span>
@@ -268,7 +273,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="pasteles" data-precio="25.00" data-calorias="420" data-descripcion="Delicado pastel combinado con capas de flan cremoso de fresa y vainilla, logrando una textura suave y un equilibrio perfecto entre dulzura y frescura.">
-                    <div class="img-producto-contenedor"><img src="pasteles/pastel_2.jpg" alt="Pastel con Flan de Fresa y Vainilla"></div>
+                    <div class="img-producto-contenedor"><img src="pasteles/pastel_2.jpg" alt="Pastel con Flan de Fresa y Vainilla" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pastel con Flan de Fresa y Vainilla</h3>
                         <span class="precio">$25.00</span>
@@ -276,7 +281,7 @@
                     </div>
 
                 <div class="tarjeta-producto" data-categoria="pasteles" data-precio="27.00" data-calorias="450" data-descripcion="Bizcocho de chocolate intenso con generoso relleno cremoso en su interior, cubierto con una capa suave que realza su sabor profundo.">
-                    <div class="img-producto-contenedor"><img src="pasteles/pastel_chocolate_con_relleno.jpg" alt="Pastel de Chocolate con Relleno"></div>
+                    <div class="img-producto-contenedor"><img src="pasteles/pastel_chocolate_con_relleno.jpg" alt="Pastel de Chocolate con Relleno" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pastel de Chocolate con Relleno</h3>
                         <span class="precio">$27.00</span>
@@ -284,7 +289,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="pasteles" data-precio="31.00" data-calorias="470" data-descripcion="Exquisita combinación de chocolate blanco y negro en capas suaves y equilibradas, creando un contraste elegante y armonioso.">
-                    <div class="img-producto-contenedor"><img src="pasteles/pastel_chocolate_negro_y_blanco.jpg" alt="Pastel de Chocolate Blanco y Negro"></div>
+                    <div class="img-producto-contenedor"><img src="pasteles/pastel_chocolate_negro_y_blanco.jpg" alt="Pastel de Chocolate Blanco y Negro" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pastel de Chocolate Blanco y Negro</h3>
                         <span class="precio">$31.00</span>
@@ -292,7 +297,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="pasteles" data-precio="27.00" data-calorias="390" data-descripcion="Pastel suave decorado con cerezas frescas y un toque delicado de crema, ofreciendo un sabor equilibrado y ligeramente afrutado.">
-                    <div class="img-producto-contenedor"><img src="pasteles/pastel_con_cerezas.jpg" alt="Pastel con Cerezas"></div>
+                    <div class="img-producto-contenedor"><img src="pasteles/pastel_con_cerezas.jpg" alt="Pastel con Cerezas" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pastel con Cerezas</h3>
                         <span class="precio">$27.00</span>
@@ -300,7 +305,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="pasteles" data-precio="16.00" data-calorias="300" data-descripcion="Ligero y aireado pastel cubierto con merengue suave y dorado, de textura delicada y dulzura equilibrada.">
-                    <div class="img-producto-contenedor"><img src="pasteles/pastel_de_merengue.jpg" alt="Pastel de Merengue"></div>
+                    <div class="img-producto-contenedor"><img src="pasteles/pastel_de_merengue.jpg" alt="Pastel de Merengue" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pastel de Merengue</h3>
                         <span class="precio">$16.00</span>
@@ -308,7 +313,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="pasteles" data-precio="15.00" data-calorias="280" data-descripcion="Bizcocho clásico, esponjoso y suave, con textura ligera y sabor tradicional que acompaña cualquier ocasión.">
-                    <div class="img-producto-contenedor"><img src="pasteles/pastel_esponjoso.jpg" alt="Pastel Esponjoso"></div>
+                    <div class="img-producto-contenedor"><img src="pasteles/pastel_esponjoso.jpg" alt="Pastel Esponjoso" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pastel Esponjoso</h3>
                         <span class="precio">$15.00</span>
@@ -316,7 +321,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="pasteles" data-precio="23.00" data-calorias="350" data-descripcion="Pastel suave de fresa con notas frescas y delicadas, elaborado con ingredientes seleccionados para un sabor natural y equilibrado.">
-                    <div class="img-producto-contenedor"><img src="pasteles/pastel_fresa.jpg" alt="Pastel de Fresa"></div>
+                    <div class="img-producto-contenedor"><img src="pasteles/pastel_fresa.jpg" alt="Pastel de Fresa" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pastel de Fresa</h3>
                         <span class="precio">$23.00</span>
@@ -324,7 +329,7 @@
                 </div>
                 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="0.25" data-calorias="90" data-descripcion="Pequeñas bolitas de chocolate suave y dulce, elaboradas artesanalmente con cacao seleccionado. Un detalle perfecto para disfrutar en cualquier momento." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="postres/bolitas_de_chocolate.jpg" alt="Bolitas de Chocolate"></div>
+                    <div class="img-producto-contenedor"><img src="postres/bolitas_de_chocolate.jpg" alt="Bolitas de Chocolate" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Bolitas de Chocolate</h3>
                         <span class="precio">$0.25</span>
@@ -332,7 +337,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="0.35" data-calorias="110" data-descripcion="Deliciosas bolitas de chocolate combinadas con trozos de nuez tostada, aportando textura crujiente y sabor intenso." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="postres/bolitas_de_chocolate_con_nuez.jpg" alt="Bolitas de Chocolate con Nuez"></div>
+                    <div class="img-producto-contenedor"><img src="postres/bolitas_de_chocolate_con_nuez.jpg" alt="Bolitas de Chocolate con Nuez" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Bolitas de Chocolate con Nuez</h3>
                         <span class="precio">$0.35</span>
@@ -340,7 +345,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="1.25" data-calorias="250" data-descripcion="Brownie de chocolate húmedo y denso, con interior suave y sabor profundo a cacao. Un clásico irresistible." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="postres/brownies.jpg" alt="Brownie"></div>
+                    <div class="img-producto-contenedor"><img src="postres/brownies.jpg" alt="Brownie" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Brownie</h3>
                         <span class="precio">$1.25</span>
@@ -348,7 +353,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="2.75" data-calorias="220" data-descripcion="Flan cremoso de textura suave y delicada, con ligero toque de caramelo que realza su dulzura tradicional." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="postres/flan.jpg" alt="Flan"></div>
+                    <div class="img-producto-contenedor"><img src="postres/flan.jpg" alt="Flan" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Flan</h3>
                         <span class="precio">$2.75</span>
@@ -356,7 +361,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="0.50" data-calorias="80" data-descripcion="Gelatina ligera y refrescante, de textura suave y sabor delicado, ideal como postre ligero." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="postres/gelatina.jpg" alt="Gelatina"></div>
+                    <div class="img-producto-contenedor"><img src="postres/gelatina.jpg" alt="Gelatina" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Gelatina</h3>
                         <span class="precio">$0.50</span>
@@ -364,7 +369,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="21.50" data-calorias="350" data-descripcion="Gelatina especial con fresas naturales y capas suaves, combinando frescura y dulzura en cada porción." data-medida="bajo pedido">
-                    <div class="img-producto-contenedor"><img src="postres/gelatina_fresas.jpg" alt="Gelatina de Fresas"></div>
+                    <div class="img-producto-contenedor"><img src="postres/gelatina_fresas.jpg" alt="Gelatina de Fresas" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Gelatina de Fresas</h3>
                         <span class="precio">$21.50</span>
@@ -372,7 +377,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="25.00" data-calorias="420" data-descripcion="Pay tradicional de manzana con relleno aromático y masa dorada y crujiente, equilibrando dulzura y notas ligeramente ácidas." data-medida="bajo pedido">
-                    <div class="img-producto-contenedor"><img src="postres/pay_de_manzana.jpg" alt="Pay de Manzana"></div>
+                    <div class="img-producto-contenedor"><img src="postres/pay_de_manzana.jpg" alt="Pay de Manzana" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Pay de Manzana</h3>
                         <span class="precio">$25.00</span>
@@ -380,7 +385,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="1.00" data-calorias="200" data-descripcion="Ponqué clásico de textura esponjosa y sabor suave, perfecto para acompañar con café o té." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="postres/ponkey.jpg" alt="Ponqué"></div>
+                    <div class="img-producto-contenedor"><img src="postres/ponkey.jpg" alt="Ponqué" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Ponqué</h3>
                         <span class="precio">$1.00</span>
@@ -388,7 +393,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="1.75" data-calorias="260" data-descripcion="Postre de chocolate cremoso y suave, con sabor intenso a cacao y textura delicada que se derrite en el paladar." data-medida="por unidad">
-                    <div class="img-producto-contenedor"><img src="postres/postre_chocolate.jpg" alt="Postre de Chocolate"></div>
+                    <div class="img-producto-contenedor"><img src="postres/postre_chocolate.jpg" alt="Postre de Chocolate" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Postre de Chocolate</h3>
                         <span class="precio">$1.75</span>
@@ -396,7 +401,7 @@
                 </div>
 
                 <div class="tarjeta-producto" data-categoria="postres" data-precio="6.75" data-calorias="320" data-descripcion="Clásico tiramisú con capas de bizcocho humedecido en espresso y crema suave de mascarpone, equilibrando intensidad y dulzura." data-medida="bajo pedido">
-                    <div class="img-producto-contenedor"><img src="postres/tiramisu.jpg" alt="Tiramisú"></div>
+                    <div class="img-producto-contenedor"><img src="postres/tiramisu.jpg" alt="Tiramisú" loading="lazy"></div>
                     <div class="info-producto">
                         <h3>Tiramisú</h3>
                         <span class="precio">$6.75</span>
@@ -407,7 +412,7 @@
 
     <div id="modal-producto" class="modal-oculto">
         <div class="modal-contenido">
-            <span class="cerrar-modal">&times;</span>
+            <span class="cerrar-modal">×</span>
 
             <div class="modal-header-pro">
                 <img id="modal-img" src="" alt="Producto">
@@ -458,11 +463,10 @@
             </div>
 
             <div class="footer-copy">
-                <p>&copy; 2026 Black Summit Coffee. Todos los derechos reservados.</p>
-                <p class="creditos-dev">Diseñado por Dominion Entertainmet.</p>
+                <p>© 2026 Black Summit Coffee. Todos los derechos reservados.</p>
+                <p class="creditos-dev">Diseñado por Zenith Studio.</p>
             </div>
         </footer>
-
 
     <script src="script.js"></script>
 </body>
